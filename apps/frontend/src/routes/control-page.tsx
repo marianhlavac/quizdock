@@ -1173,7 +1173,7 @@ function HostConsole({
       {/* Whatever the view, the participants and the quiz's outline stay beside it. */}
       <div
         className={cn(
-          'grid flex-1 items-start gap-5 lg:min-h-0 lg:grid-cols-[minmax(0,1fr)_22rem] lg:grid-rows-[minmax(0,1fr)_auto] lg:items-stretch lg:gap-y-0',
+          'grid flex-1 grid-cols-[minmax(0,1fr)] items-start gap-5 lg:min-h-0 lg:grid-cols-[minmax(0,1fr)_22rem] lg:grid-rows-[minmax(0,1fr)_auto] lg:items-stretch lg:gap-y-0',
           wideSide && !noQuiz && '2xl:grid-cols-[minmax(0,1fr)_22rem_22rem]',
         )}
       >
